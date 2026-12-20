@@ -38,3 +38,6 @@ html[lang='en']{--display:'Edu VIC WA NT Hand',Arial,sans-serif;--body:'Edu VIC 
 .rtl .work-body{padding:0 44px 18px 4px}
 .rtl .work-references{direction:rtl}
 @media(max-width:650px){.work-item summary{grid-template-columns:26px 1fr 1.3fr;gap:7px}.work-item summary strong{font-size:12px}.work-format{font-size:7px}.work-body{padding-left:33px}.rtl .work-body{padding-right:33px}.project-cover{padding:24px}.project-cover strong{font-size:38px}}
+
+.modal-media .project-cover{position:relative;inset:auto;height:100%;min-height:520px;width:100%}
+.modal-media .project-cover strong{letter-spacing:-.035em;word-spacing:.12em}
