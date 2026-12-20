@@ -146,3 +146,14 @@ html[lang='en']{--display:'Edu VIC WA NT Hand','Manrope',Arial,sans-serif;--body
 /* Frame the complete hero portrait composition, including its surrounding creative elements. */
 .hero-art{box-sizing:border-box;border:1px solid rgba(24,29,25,.14);border-radius:28px;background:rgba(255,255,255,.12);box-shadow:0 18px 42px rgba(17,21,20,.06)}
 .hero-portrait{bottom:0;object-fit:contain;object-position:center bottom}
+
+/* Keep project categories in the single top navigation bar. */
+.nav-projects{position:relative}
+.nav-projects>summary{list-style:none;cursor:pointer}
+.nav-projects>summary::-webkit-details-marker{display:none}
+.nav-projects>summary:after{content:"⌄";font-size:.9em;margin-left:5px;color:#7c9c2b}
+.nav-project-menu{position:absolute;top:calc(100% + 14px);left:-16px;min-width:180px;padding:8px;background:#f7f5ee;border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 30px rgba(17,21,20,.12);display:grid;gap:2px;z-index:20}
+.nav-project-menu a{display:block;padding:10px 12px;border-radius:7px;white-space:nowrap}
+.nav-project-menu a:hover{background:rgba(124,156,43,.12)}
+.rtl .nav-projects>summary:after{margin-left:0;margin-right:5px}
+.rtl .nav-project-menu{left:auto;right:-16px}
