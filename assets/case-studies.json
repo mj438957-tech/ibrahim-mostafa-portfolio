@@ -134,10 +134,6 @@
         "مرجع تنسيق ستايلات الكنبة",
         "https://www.behance.net/gallery/195284103/FURNITURE-CAMPAIGN-FOR-INTERIOR-DESIGN-STYLES"
       ],
-      "F2": [
-        "فيديو مرجعي لتحويل غرفة معيشة",
-        "https://www.youtube.com/watch?v=POVISON_Living_Room_Makeover"
-      ],
       "F3": [
         "مرجع فيديو تعليمي لقياس الكنبة",
         "https://www.youtube.com/watch?v=sm2epeqHC-E"
@@ -154,13 +150,6 @@
         "عرض نفس الكنبة بثلاثة تنسيقات: Minimal، Warm and Cozy، وBold and Colorful، ثم مقارنة الإطلالات.",
         "كنبة واحدة، تلات ستايلات.",
         "F1"
-      ],
-      [
-        "Before & After Reel",
-        "Living Room Makeover",
-        "تحويل غرفة معيشة صغيرة وفارغة: الغرفة الفاضية، وصول الأثاث، التركيب، تفاصيل الديكور، ثم الكشف النهائي باستخدام كاميرا ثابتة وmatch cuts.",
-        "من غرفة فاضية لمساحة مريحة.",
-        "F2"
       ],
       [
         "Educational Carousel",
@@ -610,10 +599,6 @@
         "مرجع حملة مطعم برجر",
         "https://www.behance.net/gallery/247532831/Social-media-campaign-for-a-burger-restaurant"
       ],
-      "B4": [
-        "مرجع إعلان برجر سينمائي",
-        "https://www.youtube.com/watch?v=nfXbBg5CQ8c"
-      ],
       "B5": [
         "مرجع Burger B-roll",
         "https://www.youtube.com/watch?v=7FrsONuque0"
@@ -625,10 +610,6 @@
       "B7": [
         "اقتراح creator — Amr El Hady",
         "https://www.instagram.com/amrelhady__/"
-      ],
-      "B8": [
-        "قائمة ومنيو Burger In Box",
-        "https://geteatnow.app/restaurant/burger-in-box"
       ],
       "B9": [
         "مرجع الطلب عبر Talabat",
@@ -648,27 +629,6 @@
         "B1+B3"
       ],
       [
-        "Story",
-        "Mood Poll",
-        "تصويت: بيف ولا تشيكن؟",
-        "",
-        "B0+B8"
-      ],
-      [
-        "Reel",
-        "The Box Reveal",
-        "فتح البوكس بشكل سينمائي والكشف عن البرجر.",
-        "",
-        "B4+B5"
-      ],
-      [
-        "Story",
-        "Guess the Bite",
-        "تخمين المنتج من صورة مقربة.",
-        "",
-        "B8+B1"
-      ],
-      [
         "Carousel",
         "Choose Your Box",
         "اختيار البوكس حسب المود ونوع الأكل المفضل.",
@@ -683,32 +643,11 @@
         "B0+B9"
       ],
       [
-        "Reel",
-        "Lunch Indecision",
-        "موقف كوميدي بين أصحاب محتارين ياكلوا إيه.",
-        "",
-        "B4+B5"
-      ],
-      [
-        "Story",
-        "Tag a Friend",
-        "سؤال مين شريك البوكس؟",
-        "",
-        "B8"
-      ],
-      [
         "Static",
         "Menu Decision",
         "عرض المنتج لمساعدة العميل في اختيار طلبه.",
         "",
         "B1+B2"
-      ],
-      [
-        "Reel",
-        "Kitchen to Box",
-        "رحلة البرجر من الشواية حتى التغليف.",
-        "",
-        "B6+B4"
       ],
       [
         "Story",
@@ -726,34 +665,6 @@
       ],
       [
         "Story",
-        "Heat Teaser",
-        "سؤال: بتحب الأكل حار ولا عادي؟",
-        "",
-        "B8"
-      ],
-      [
-        "Reel",
-        "Sound of Lunch",
-        "ASMR لأصوات الشوي والتحضير والتغليف.",
-        "",
-        "B4+B5"
-      ],
-      [
-        "Story",
-        "Poll Results",
-        "عرض نتائج التصويت الحقيقية عند توفرها.",
-        "",
-        "B8"
-      ],
-      [
-        "Reel",
-        "Hot and Spicy Food Day",
-        "مقارنة البرجر الحار بالكلاسيك.",
-        "",
-        "B4+B5"
-      ],
-      [
-        "Story",
         "FAQ",
         "إجابة أسئلة العملاء قبل الطلب.",
         "",
@@ -767,32 +678,11 @@
         "B2+B10"
       ],
       [
-        "Reel",
-        "Cheese Macro Teaser",
-        "لقطات قريبة للجبنة وهي بتسيح.",
-        "",
-        "B4+B5"
-      ],
-      [
         "Static",
         "Cheese Lovers Day",
         "إبراز البرجر والجبنة بمناسبة يوم محبي الجبنة.",
         "",
         "B1+B3"
-      ],
-      [
-        "Story",
-        "Question Box",
-        "سؤال الجمهور: إيه أكتر حاجة بتدور عليها في البرجر؟",
-        "",
-        "B8"
-      ],
-      [
-        "Reel",
-        "First Bite UGC",
-        "فتح الطلب وأول قضمة ورأي حقيقي من creator.",
-        "",
-        "B7+B8"
       ],
       [
         "Story",
@@ -814,20 +704,6 @@
         "كواليس التصوير والنتيجة النهائية.",
         "",
         "B6"
-      ],
-      [
-        "Reel",
-        "From Craving to Order",
-        "رحلة العميل من الجوع لحد استلام الطلب.",
-        "",
-        "B9+B4"
-      ],
-      [
-        "Story",
-        "Monthly Recap",
-        "التصويت على أفضل محتوى خلال الشهر.",
-        "",
-        "B0+B8"
       ],
       [
         "Static",
