@@ -102,3 +102,43 @@ html[lang='en']{--display:'Edu VIC WA NT Hand','Manrope',Arial,sans-serif;--body
 .buyer-summary>small{grid-column:1/-1;color:#c5c9bf}
 @media(max-width:900px){.hero-portrait{height:100%;right:0}.buyer-brand-grid{grid-template-columns:1fr}}
 @media(max-width:650px){.hero-art{height:390px}.hero-portrait{height:100%;right:2%;max-width:84%}.profile-photo{width:240px!important;height:360px!important;margin:0 auto 28px}.persona-list{grid-template-columns:1fr}.persona-facts,.buyer-summary{grid-template-columns:1fr}.buyer-summary>p,.buyer-summary>small{grid-column:auto}.buyer-brand{padding:20px}.buyer-role{padding:17px}}
+
+
+/* Visual identity and packaging concepts */
+.visual-identity-section{--morva-ivory:#F4EBDD;--morva-emerald:#004C3F;--morva-gold:#B59655;--morva-beige:#D8C5A4}
+.visual-identity-intro{display:grid;grid-template-columns:1fr minmax(260px,.9fr);gap:clamp(24px,5vw,72px);align-items:end;margin:34px 0 24px;padding:clamp(24px,4vw,44px);border-radius:var(--radius-lg,28px);background:var(--morva-ivory);color:#18352c}
+.visual-kicker{font-size:.72rem;letter-spacing:.13em;font-weight:750;color:var(--morva-emerald)}
+.visual-identity-intro h3,.packaging-concepts-head h3{margin:10px 0;font-size:clamp(1.5rem,3vw,2.35rem);line-height:1.08}
+.visual-identity-intro p,.packaging-concepts-head p{max-width:650px;color:#42554b}
+.palette-ratio{display:grid;grid-template-columns:7fr 2fr 1fr;gap:5px;height:56px;border-radius:999px;overflow:hidden;background:#fff}
+.palette-ratio>div{display:grid;place-items:center;color:#fff;font-weight:800}
+.palette-ratio>div:first-child{background:var(--morva-ivory);color:var(--morva-emerald)}
+.palette-ratio>div:nth-child(2){background:var(--morva-emerald)}
+.palette-ratio>div:nth-child(3){background:var(--morva-gold)}
+.identity-swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.identity-swatch{overflow:hidden;border:1px solid rgba(24,53,44,.1);border-radius:20px;background:#fff}
+.swatch-color{height:112px}
+.swatch-ivory .swatch-color{background:var(--morva-ivory)}
+.swatch-emerald .swatch-color{background:var(--morva-emerald)}
+.swatch-gold .swatch-color{background:var(--morva-gold)}
+.swatch-beige .swatch-color{background:var(--morva-beige)}
+.identity-swatch>div:last-child{padding:18px}
+.identity-swatch span,.packaging-concept>div:last-child>span{font-size:.65rem;letter-spacing:.09em;font-weight:750;color:var(--muted,#777)}
+.identity-swatch h3{margin:7px 0 2px;font-size:1rem}
+.identity-swatch code{font-size:.83rem;color:var(--muted,#777)}
+.packaging-concepts-head{display:flex;justify-content:space-between;gap:32px;align-items:end;margin:clamp(56px,8vw,100px) 0 22px}
+.packaging-concepts-head p{max-width:520px;margin:0}
+.packaging-concepts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.packaging-concept{display:grid;grid-template-columns:minmax(130px,.7fr) 1fr;gap:22px;align-items:center;padding:20px;border:1px solid var(--line,rgba(20,30,25,.12));border-radius:22px;background:var(--surface,#fff)}
+.packaging-concept h4{margin:7px 0;font-size:1.25rem}
+.packaging-concept p{margin:0;color:var(--muted,#777);font-size:.9rem}
+.packaging-mock{min-height:230px;border-radius:16px;background:var(--morva-ivory);color:var(--morva-emerald);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;border:1px solid rgba(0,76,63,.1)}
+.mock-brand{font-family:Georgia,serif;font-size:1.2rem;letter-spacing:.17em;font-weight:700}
+.mock-leaf{font-size:2rem;line-height:1.15;color:var(--morva-emerald)}
+.mock-product{text-align:center;font-weight:800;letter-spacing:.1em;font-size:.88rem;line-height:1.25}
+.mock-detail{position:absolute;bottom:14px;font-size:.62rem;letter-spacing:.12em}
+.mock-butter:after,.mock-tint:after,.mock-balm:after,.mock-serum:after{content:"";position:absolute;inset:10px;border:1px solid rgba(181,150,85,.68);border-radius:10px;pointer-events:none}
+.mock-tint{background:#f3e3d7}.mock-balm{background:#ede1cf}.mock-serum{background:#e4eadf}
+.portfolio-note{margin-top:24px}
+@media(max-width:760px){.visual-identity-intro{grid-template-columns:1fr}.identity-swatches{grid-template-columns:repeat(2,minmax(0,1fr))}.packaging-concepts-head{display:block}.packaging-concepts-head p{margin-top:14px}.packaging-concepts{grid-template-columns:1fr}.packaging-concept{grid-template-columns:minmax(110px,.7fr) 1fr}.packaging-mock{min-height:205px}}
+@media(max-width:420px){.packaging-concept{grid-template-columns:1fr}.packaging-mock{min-height:220px}}
