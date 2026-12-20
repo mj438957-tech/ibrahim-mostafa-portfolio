@@ -1,0 +1,1096 @@
+{
+  "espressolab": {
+    "refs": {
+      "E1": [
+        "مرجع التصميم — قهوة واستراحة",
+        "https://www.behance.net/gallery/211600137/coffee-break-%28social-media-design-%29"
+      ],
+      "E2": [
+        "مرجع كاروسيل — كافيه",
+        "https://www.behance.net/gallery/162766427/Instagram-Carousel-for-Coffee-Shop"
+      ],
+      "E3": [
+        "مرجع إعلان قهوة سينمائي",
+        "https://www.youtube.com/watch?v=PitStop63"
+      ],
+      "E4": [
+        "مرجع قهوة عمودي إضافي",
+        "https://contra.com/p/LNgRNB3r-slow-hour-coffee-spec-ad-vertical-brand-reel"
+      ]
+    },
+    "items": [
+      [
+        "Static",
+        "Too Many Tabs Open?",
+        "ربط ضغط الشغل وكثرة المهام باستراحة قهوة؛ كوب وسط نوافذ كمبيوتر مفتوحة يوضح الحاجة لبريك.",
+        "Too many tabs open?",
+        "E1"
+      ],
+      [
+        "Carousel",
+        "Home vs Café",
+        "مقارنة القهوة في البيت والكافيه من حيث الراحة والتركيز وتغيير الجو والتواصل. الشرائح: البيت ولا الكافيه؟ الهدوء، تغيير الجو، ثم اختيار الجمهور.",
+        "البيت ولا الكافيه؟",
+        "E2"
+      ],
+      [
+        "Sales Reel",
+        "Order Now on Talabat",
+        "موظف مضغوط ومش فاضي ينزل، فيطلب قهوته لحد المكتب. تسلسل: مش فاضي تنزل؟ الشغل لسه طويل؟ خلي قهوتك تيجي لحد عندك. Espressolab on Talabat. Order Now.",
+        "خلي قهوتك تيجي لحد عندك.",
+        "E3+E4"
+      ]
+    ]
+  },
+  "real-estate": {
+    "refs": {
+      "R1": [
+        "مرجع كاروسيل أسئلة شراء العقار",
+        "https://www.behance.net/gallery/244006801/Home-Buying-Inspection-Tips-Real-Estate-Carousel"
+      ],
+      "R2": [
+        "مرجع كواليس إنتاج عقاري",
+        "https://www.behance.net/gallery/234474587/Real-Estate-Video-Production"
+      ],
+      "R3": [
+        "مرجع ستوري This or That",
+        "https://marketplace.canva.com/EAFgZwdAisg/1/0/900w/canva-purple-modern-this-or-that-real-estate-edition-instagram-story-c5Q7vpdmCqQ.jpg"
+      ],
+      "R4": [
+        "مرجع فيديو تفاعلي",
+        "https://www.youtube.com/watch?v=MnW45dSfBJo"
+      ]
+    },
+    "items": [
+      [
+        "Carousel",
+        "5 أسئلة قبل معاينة عقار",
+        "مساعدة العميل يعرف الأسئلة المهمة قبل المعاينة: المساحة، التشطيب والمرافق، الصيانة والخدمات، المستندات، والتكلفة وشروط الدفع.",
+        "قبل ما تعاين العقار اسأل 5 أسئلة.",
+        "R1"
+      ],
+      [
+        "Behind the Scenes Reel",
+        "قبل ما العميل يوصل",
+        "إظهار تجهيز الفريق قبل المعاينة: الوصول للعقار، تجهيز المكان، مراجعة التفاصيل، تجهيز التصوير، تصوير الجولة، والنتيجة النهائية.",
+        "الكواليس قبل جولة العميل.",
+        "R2"
+      ],
+      [
+        "Interactive Story",
+        "This or That — نفس الميزانية",
+        "مقارنة شقة أكبر بعيدة عن الشغل بشقة أصغر قريبة منه، والتصويت عبر Instagram Poll.",
+        "بنفس الميزانية، تختار إيه؟",
+        "R3+R4"
+      ]
+    ]
+  },
+  "medical": {
+    "refs": {
+      "M1": [
+        "مرجع تصاميم توعية جلدية",
+        "https://www.behance.net/gallery/229064533/Indiana-University-%28Dermatology%29-Social-Media-Designs"
+      ],
+      "M2": [
+        "مرجع فيديو تجربة مريض",
+        "https://www.youtube.com/shorts/QtO9s-gqf8c"
+      ],
+      "M3": [
+        "مرجع إنتاج شهادات مرضى",
+        "https://www.behance.net/gallery/243200935/Patient-Testimonials-Production"
+      ],
+      "M4": [
+        "مرجع ريل طبي بأسلوب بودكاست",
+        "https://www.behance.net/gallery/241072977/-reels-from-podcast-doctor-shorts"
+      ]
+    },
+    "items": [
+      [
+        "Educational Carousel",
+        "أول زيارة لدكتور الجلدية؟",
+        "تجهيز المريض لأول زيارة بخمسة أسئلة: التشخيص المحتمل، الخيارات المناسبة، الآثار الجانبية، الاستخدام والمتابعة، وموعد الرجوع.",
+        "أول زيارة لدكتور الجلدية؟",
+        "M1"
+      ],
+      [
+        "Patient Testimonial Reel",
+        "تجربة مريض مع الطبيب",
+        "مريض حقيقي يحكي عن المشكلة والمخاوف، الزيارة، الرعاية والمتابعة، بموافقته.",
+        "رحلة المريض من المشكلة للمتابعة.",
+        "M2+M3"
+      ],
+      [
+        "Doctor Q&A Reel",
+        "سؤال طبي شائع",
+        "طبيب يجاوب ببساطة على سؤال: هل أصحاب البشرة الجافة معرضون لحب الشباب؟ Talking head، لقطات متوسطة قريبة، jump cuts وترجمة.",
+        "هل أصحاب البشرة الجافة معرضين لحب الشباب؟",
+        "M4"
+      ]
+    ]
+  },
+  "furniture": {
+    "refs": {
+      "F1": [
+        "مرجع تنسيق ستايلات الكنبة",
+        "https://www.behance.net/gallery/195284103/FURNITURE-CAMPAIGN-FOR-INTERIOR-DESIGN-STYLES"
+      ],
+      "F2": [
+        "فيديو مرجعي لتحويل غرفة معيشة",
+        "https://www.youtube.com/watch?v=POVISON_Living_Room_Makeover"
+      ],
+      "F3": [
+        "مرجع فيديو تعليمي لقياس الكنبة",
+        "https://www.youtube.com/watch?v=sm2epeqHC-E"
+      ],
+      "F4": [
+        "فيديو شرح قياس الأثاث — مرجع تعليمي محلي",
+        ""
+      ]
+    },
+    "items": [
+      [
+        "Styling Reel",
+        "One Sofa, Three Styles",
+        "عرض نفس الكنبة بثلاثة تنسيقات: Minimal، Warm and Cozy، وBold and Colorful، ثم مقارنة الإطلالات.",
+        "كنبة واحدة، تلات ستايلات.",
+        "F1"
+      ],
+      [
+        "Before & After Reel",
+        "Living Room Makeover",
+        "تحويل غرفة معيشة صغيرة وفارغة: الغرفة الفاضية، وصول الأثاث، التركيب، تفاصيل الديكور، ثم الكشف النهائي باستخدام كاميرا ثابتة وmatch cuts.",
+        "من غرفة فاضية لمساحة مريحة.",
+        "F2"
+      ],
+      [
+        "Educational Carousel",
+        "How to Measure Before Buying",
+        "قياس مساحة الغرفة وأبعاد الكنبة والأبواب والممرات والسلم، وترك مساحة للحركة قبل الشراء.",
+        "قبل ما تشتري الكنبة، قيس المكان.",
+        "F3+F4"
+      ]
+    ]
+  },
+  "ctrl-cairo": {
+    "refs": {
+      "C1": [
+        "مرجع TikTok — One Piece, Three Looks",
+        "https://www.tiktok.com/@an.ie77/video/7658938605850725639"
+      ],
+      "C2": [
+        "رابط بديل للمرجع",
+        "https://shorti.ai/en/v/tiktok_7658938605850725639"
+      ],
+      "C3": [
+        "إلهام إضافي — styling",
+        "https://www.instagram.com/reel/Df1c-sjjUa1/"
+      ],
+      "C4": [
+        "إلهام تقسيم الشاشة",
+        "https://www.instagram.com/reel/DaDOHQTKTKn/"
+      ],
+      "C5": [
+        "مرجع TikTok — Outfit Panic",
+        "https://www.tiktok.com/@seok_27/video/7713895563485252882"
+      ],
+      "C6": [
+        "رابط بديل للمرجع",
+        "https://shorti.ai/en/v/tiktok_7713895563485252882"
+      ]
+    },
+    "items": [
+      [
+        "Styling Reel",
+        "One Piece, Three Looks",
+        "قطعة ملابس واحدة بثلاث إطلالات. 18 ثانية مقترحة: القطعة، اللوك الأول والثاني والثالث، ثم lineup نهائي. كاميرا ثابتة، full body، match cuts ومزامنة مع الإيقاع.",
+        "One Piece. Three Looks. — Which look is yours?",
+        "C1+C2+C3+C4"
+      ],
+      [
+        "Scripted Comedy Reel",
+        "Outfit Panic",
+        "شخص أصحابه تحت وهو لسه محتار: رسالة يلا إحنا تحت، يقول جاهز، يفتح الدولاب ويجرب أطقم، وبعد 20 دقيقة يطلع باللوك النهائي ويقول أنا نازل أهو.",
+        "منشن صاحبك اللي دايمًا بيتأخر.",
+        "C5+C6"
+      ]
+    ]
+  },
+  "morva": {
+    "refs": {
+      "V1": [
+        "صفحة MORVA الرسمية على إنستجرام",
+        "https://www.instagram.com/morva.eg_/"
+      ],
+      "V2": [
+        "موقع MORVA",
+        "https://morvaeg.com"
+      ],
+      "V3": [
+        "صفحة MORVA على فيسبوك",
+        "https://www.facebook.com/morva.eg/"
+      ],
+      "V4": [
+        "عرض مشروع تحليل المنافسين — 56 شريحة",
+        "https://www.canva.com/design/DAHZIbbcLWY/view"
+      ]
+    },
+    "items": [
+      [
+        "Static",
+        "Body Butter",
+        "توضيح ترطيب الجسم واستخدام المنتج ضمن الروتين اليومي.",
+        "",
+        "V1+V2"
+      ],
+      [
+        "Static",
+        "Hair Serum",
+        "تقديم السيروم ضمن روتين العناية بالشعر مع التركيز على مظهر الشعر والهيشان.",
+        "",
+        "V1+V2"
+      ],
+      [
+        "Static",
+        "Lip & Cheek Tint",
+        "إظهار اللون الطبيعي واستخدام المنتج على الشفايف والخدود.",
+        "",
+        "V1+V2"
+      ],
+      [
+        "Static",
+        "Glossy Lip Balm",
+        "إبراز الترطيب واللمعة الخفيفة.",
+        "",
+        "V1+V2"
+      ],
+      [
+        "Static",
+        "How to Order",
+        "شرح خطوات الطلب بعد تأكيد قنوات البيع المتاحة.",
+        "",
+        "V2"
+      ],
+      [
+        "Static",
+        "What's in Your Bag?",
+        "عرض المنتجات التي يمكن اصطحابها يوميًا داخل الشنطة.",
+        "",
+        "V1"
+      ],
+      [
+        "Carousel",
+        "روتينك في أربع منتجات",
+        "التعريف بالمنتجات الأربعة واستخدام كل منتج — 5 شرائح.",
+        "",
+        "V4"
+      ],
+      [
+        "Carousel",
+        "Tint vs Lip Balm",
+        "توضيح الفرق بين المنتجين وأهداف الاستخدام — 4 شرائح.",
+        "",
+        "V4"
+      ],
+      [
+        "Carousel",
+        "روتين بسيط بعد الشاور",
+        "تقديم خطوات روتين العناية اليومية — 4 شرائح.",
+        "",
+        "V4"
+      ],
+      [
+        "Carousel",
+        "قبل ما تختاري سيروم الشعر",
+        "معلومات تساعد الجمهور على اختيار المنتج — 4 شرائح.",
+        "",
+        "V4"
+      ],
+      [
+        "Carousel",
+        "إجابات سريعة عن MORVA",
+        "الإجابة عن الأسئلة المتكررة — 3 شرائح.",
+        "",
+        "V4"
+      ],
+      [
+        "Carousel",
+        "تبدأي بأنهي منتج؟",
+        "مساعدة الجمهور على اختيار المنتج المناسب لاحتياجه — 5 شرائح.",
+        "",
+        "V4"
+      ],
+      [
+        "Story",
+        "أنهي منتج حابة تجربيه؟",
+        "تصويت لاختيار المنتج.",
+        "",
+        "V1"
+      ],
+      [
+        "Story",
+        "Tint ولا Lip Balm؟",
+        "اختيار تفاعلي بين المنتجين.",
+        "",
+        "V1"
+      ],
+      [
+        "Story",
+        "ثلاث لحظات من روتينك",
+        "ثلاث إطارات لروتين اليوم.",
+        "",
+        "V1"
+      ],
+      [
+        "Story",
+        "اسألي MORVA",
+        "صندوق أسئلة للجمهور.",
+        "",
+        "V1"
+      ],
+      [
+        "Story",
+        "اختاري لمستك النهارده",
+        "اختيار تفاعلي للمنتج أو اللمسة.",
+        "",
+        "V1"
+      ],
+      [
+        "Story",
+        "اللون على الحقيقة",
+        "إظهار اللون الفعلي في إطارين.",
+        "",
+        "V1"
+      ],
+      [
+        "Story",
+        "أسئلة الشحن والأسعار",
+        "معلومات عن الشحن والأسعار.",
+        "",
+        "V2"
+      ],
+      [
+        "Story",
+        "المنتجات والأسعار الرسمية",
+        "عرض المنتجات والأسعار الرسمية.",
+        "",
+        "V2"
+      ],
+      [
+        "Story",
+        "الأسئلة اللي بتتكرر",
+        "إجابات FAQ.",
+        "",
+        "V1+V2"
+      ],
+      [
+        "Story",
+        "المنتج اللي شد اهتمامكم",
+        "قصة تفاعلية لمعرفة المنتج الأكثر جذبًا.",
+        "",
+        "V1"
+      ],
+      [
+        "Story",
+        "إيه اللي تحبي تشوفيه في ديسمبر؟",
+        "صندوق أسئلة لاستطلاع المحتوى المطلوب.",
+        "",
+        "V1"
+      ],
+      [
+        "Earlier Reel Concept",
+        "Meet MORVA",
+        "التعريف بالبراند ومنتجاته.",
+        "",
+        "V1"
+      ],
+      [
+        "Earlier Reel Concept",
+        "Three Tips for Frizzy Hair",
+        "ثلاث نصائح للتعامل مع هيشان الشعر.",
+        "",
+        "V1"
+      ],
+      [
+        "Earlier Reel Concept",
+        "Body Butter vs Body Cream",
+        "مقارنة القوام وطريقة الاستخدام.",
+        "",
+        "V1"
+      ],
+      [
+        "Earlier Reel Concept",
+        "How to Use Tint",
+        "شرح استخدام التينت على الخدود والشفايف.",
+        "",
+        "V1"
+      ]
+    ]
+  },
+  "dice": {
+    "refs": {
+      "D1": [
+        "مرجع الحملة — Everyday clothing",
+        "https://www.behance.net/gallery/243793339/Everywear-Cloth-Branding"
+      ],
+      "D2": [
+        "مرجع حملة أزياء حضرية",
+        "https://www.behance.net/gallery/255613987/Fashion-Brand-Promotional-Campaign-Urban-Comfort"
+      ],
+      "D3": [
+        "مرجع كاروسيل سوشيال",
+        "https://www.behance.net/gallery/204437617/Social-Media-Carousel"
+      ],
+      "D4": [
+        "مرجع حملة أزياء وتفاصيل",
+        "https://www.behance.net/gallery/255040313/Altea-Fashion-Social-Campaign-Visual-Identity"
+      ],
+      "D5": [
+        "مرجع UGC",
+        "https://www.instagram.com/p/DOlalQJjDRg/"
+      ],
+      "D6": [
+        "مرجع styling مشترك مع CTRL",
+        "https://www.tiktok.com/@an.ie77/video/7658938605850725639"
+      ]
+    },
+    "items": [
+      [
+        "Static",
+        "Morning — صباحك على راحتك",
+        "شخص يبدأ يومه بملابس مريحة وسط إضاءة صباحية طبيعية وهادئة؛ lifestyle photography وخط بسيط.",
+        "صباحك على راحتك.",
+        "D1"
+      ],
+      [
+        "Static",
+        "Evening — آخر مشوار",
+        "شخص في آخر اليوم ولا يزال مرتاحًا في ملابسه أثناء الخروج والمشاوير.",
+        "آخر مشوار... ولسه على راحتك.",
+        "D2"
+      ],
+      [
+        "Carousel",
+        "A Long Day",
+        "متابعة شخص خلال مراحل يومه مع استمرار إحساس الراحة: أول اليوم، الشغل، بعد الشغل، آخر مشوار، ثم DICE.",
+        "يومك طويل... خليه على راحتك.",
+        "D3"
+      ],
+      [
+        "Carousel",
+        "Comfort in Details",
+        "إبراز تفاصيل الملابس والخامات والتصميم بصور قريبة وتكوينات بسيطة.",
+        "الراحة في التفاصيل.",
+        "D4"
+      ],
+      [
+        "UGC Reel",
+        "Get Ready With Me",
+        "شخص يجهز ليوم طويل ويختار Basic T-shirt من DICE، يأخذ شنطته ومفاتيحه ويخرج؛ تصوير هاتف طبيعي وVO محادثي.",
+        "يوم طويل؟ اختار راحتك.",
+        "D5"
+      ],
+      [
+        "Styling Reel",
+        "Same Basics, Different Vibes",
+        "نفس التيشيرت بثلاث إطلالات لمراحل اليوم؛ انتقالات Work، Casual، Night، split screen ونهاية DICE.",
+        "نفس الـbasic، 3 vibes.",
+        "D6"
+      ]
+    ]
+  },
+  "cilantro": {
+    "refs": {
+      "K1": [
+        "مرجع خطوات تحضير القهوة",
+        "https://www.youtube.com/watch?v=K7RkswkDvQg"
+      ],
+      "K2": [
+        "مرجع Instagram — Behind the scenes",
+        "https://www.instagram.com/reel/DZzsjB0x91S/"
+      ],
+      "K3": [
+        "مرجع Coffee Personality",
+        "https://www.linkedin.com/posts/alliant-coffee-solutions_whats-your-coffee-personality-activity-7492972116707827714-LKdO"
+      ],
+      "K4": [
+        "مرجع Instagram — Coffee quiz",
+        "https://www.instagram.com/p/Dao5-ESCo9v/"
+      ],
+      "K5": [
+        "مرجع Starbucks storytelling",
+        "https://www.youtube.com/watch?v=GxYj-JIwusM"
+      ],
+      "K6": [
+        "مرجع Instagram — Storytelling",
+        "https://www.instagram.com/reel/Db3Uh7WxOjw/"
+      ]
+    },
+    "items": [
+      [
+        "EGC Reel",
+        "Behind the Scenes — Coffee Journey",
+        "رحلة تحضير القهوة من حبوب البن للطحن والـtamping واستخلاص الإسبريسو وصب اللبن للكوب النهائي.",
+        "قبل ما قهوتك توصلك، في تفاصيل صغيرة بتعمل فرق. إيه قهوتك الصبح؟",
+        "K1+K2"
+      ],
+      [
+        "Quiz Carousel",
+        "Coffee Personality",
+        "ربط نوع القهوة بالشخصية والمزاج: Espresso سريع ومركز، Latte هادي، Iced Coffee متجدد؛ 5 شرائح.",
+        "إنت قهوتك شبه مودك؟",
+        "K3+K4"
+      ],
+      [
+        "Storytelling Reel",
+        "Take a Break",
+        "موظف مضغوط في المكتب، صاحبه يقترح بريك، يروحوا Cilantro ويطلبوا قهوة ومخبوزات ويرجعوا بمزاج أفضل.",
+        "عشر دقايق بريك ممكن يفرقوا في يوم طويل.",
+        "K5+K6"
+      ]
+    ]
+  },
+  "english-capsules": {
+    "refs": {
+      "L1": [
+        "BBC Learning English — Interview tips",
+        "https://www.youtube.com/shorts/bpEh_sEsYok"
+      ],
+      "L2": [
+        "مرجع سؤال Tell me about yourself",
+        "https://www.linkedin.com/posts/rod-simas-39a20b10_can-you-activity-7300496965123936256-lDLF"
+      ],
+      "L3": [
+        "مرجع Instagram — Interview answers",
+        "https://www.instagram.com/p/Dejk1C9FIML/"
+      ],
+      "L4": [
+        "مرجع حملة أكاديمية إنجليزي",
+        "https://www.behance.net/gallery/248044543/English-Academy-Social-Media-Campaign"
+      ]
+    },
+    "items": [
+      [
+        "How-to Reel",
+        "Job Interview Tips",
+        "مدرب لغة إنجليزية يشرح ثلاث جمل تساعد الباحثين عن عمل: I have experience in… / I’m particularly good at… / I’m looking to grow in…",
+        "عندك إنترفيو؟ جرب الجمل دي.",
+        "L1"
+      ],
+      [
+        "Quiz Carousel",
+        "Tell Me About Yourself",
+        "مقارنة إجابتين لسؤال المقابلة: إجابة عامة عن hardworking person مقابل خبرة ومهارات محددة؛ 4 شرائح مع شرح لماذا B أقوى.",
+        "Tell me about yourself. تختار A ولا B؟",
+        "L2+L3"
+      ],
+      [
+        "Sales Static",
+        "Apply Now",
+        "تصميم إعلاني يوضح فوائد التدريب على المحادثة والاستعداد لمقابلات العمل: Speaking Practice وInterview Scenarios.",
+        "اتكلم بثقة في الإنترفيو. ابعتلنا تعرف التفاصيل.",
+        "L4"
+      ]
+    ]
+  },
+  "burger": {
+    "refs": {
+      "B0": [
+        "قنوات Burger In Box الرسمية",
+        "https://linktr.ee/BURGERINBOXX"
+      ],
+      "B1": [
+        "مرجع تصميم DRIP BURGER",
+        "https://www.behance.net/gallery/250488467/DRIP-BURGER-Social-Media-Design-Campaign"
+      ],
+      "B2": [
+        "مرجع WAK WAK Burger",
+        "https://www.behance.net/gallery/238654269/WAK-WAK-Burger-Social-Media"
+      ],
+      "B3": [
+        "مرجع حملة مطعم برجر",
+        "https://www.behance.net/gallery/247532831/Social-media-campaign-for-a-burger-restaurant"
+      ],
+      "B4": [
+        "مرجع إعلان برجر سينمائي",
+        "https://www.youtube.com/watch?v=nfXbBg5CQ8c"
+      ],
+      "B5": [
+        "مرجع Burger B-roll",
+        "https://www.youtube.com/watch?v=7FrsONuque0"
+      ],
+      "B6": [
+        "مرجع كواليس مطبخ",
+        "https://www.youtube.com/watch?v=sq3sWEcV3HE"
+      ],
+      "B7": [
+        "اقتراح creator — Amr El Hady",
+        "https://www.instagram.com/amrelhady__/"
+      ],
+      "B8": [
+        "قائمة ومنيو Burger In Box",
+        "https://geteatnow.app/restaurant/burger-in-box"
+      ],
+      "B9": [
+        "مرجع الطلب عبر Talabat",
+        "https://www.talabat.com/egypt/burger-in-box"
+      ],
+      "B10": [
+        "مرجع حملة Juicy Burger",
+        "https://www.behance.net/gallery/205254287/SOCIAL-MEDIA-Burger"
+      ]
+    },
+    "items": [
+      [
+        "Static",
+        "Campaign Launch",
+        "افتتاح الكامبين بصورة البوكس وهو بيتفتح.",
+        "",
+        "B1+B3"
+      ],
+      [
+        "Story",
+        "Mood Poll",
+        "تصويت: بيف ولا تشيكن؟",
+        "",
+        "B0+B8"
+      ],
+      [
+        "Reel",
+        "The Box Reveal",
+        "فتح البوكس بشكل سينمائي والكشف عن البرجر.",
+        "",
+        "B4+B5"
+      ],
+      [
+        "Story",
+        "Guess the Bite",
+        "تخمين المنتج من صورة مقربة.",
+        "",
+        "B8+B1"
+      ],
+      [
+        "Carousel",
+        "Choose Your Box",
+        "اختيار البوكس حسب المود ونوع الأكل المفضل.",
+        "",
+        "B2+B10"
+      ],
+      [
+        "Story",
+        "Order Route",
+        "شرح خطوات الطلب.",
+        "",
+        "B0+B9"
+      ],
+      [
+        "Reel",
+        "Lunch Indecision",
+        "موقف كوميدي بين أصحاب محتارين ياكلوا إيه.",
+        "",
+        "B4+B5"
+      ],
+      [
+        "Story",
+        "Tag a Friend",
+        "سؤال مين شريك البوكس؟",
+        "",
+        "B8"
+      ],
+      [
+        "Static",
+        "Menu Decision",
+        "عرض المنتج لمساعدة العميل في اختيار طلبه.",
+        "",
+        "B1+B2"
+      ],
+      [
+        "Reel",
+        "Kitchen to Box",
+        "رحلة البرجر من الشواية حتى التغليف.",
+        "",
+        "B6+B4"
+      ],
+      [
+        "Story",
+        "Kitchen Detail",
+        "صوت الشواية وكواليس التحضير.",
+        "",
+        "B6"
+      ],
+      [
+        "Carousel",
+        "How to Order",
+        "شرح خطوات الطلب واختيار المنطقة والمنيو.",
+        "",
+        "B2+B9"
+      ],
+      [
+        "Story",
+        "Heat Teaser",
+        "سؤال: بتحب الأكل حار ولا عادي؟",
+        "",
+        "B8"
+      ],
+      [
+        "Reel",
+        "Sound of Lunch",
+        "ASMR لأصوات الشوي والتحضير والتغليف.",
+        "",
+        "B4+B5"
+      ],
+      [
+        "Story",
+        "Poll Results",
+        "عرض نتائج التصويت الحقيقية عند توفرها.",
+        "",
+        "B8"
+      ],
+      [
+        "Reel",
+        "Hot and Spicy Food Day",
+        "مقارنة البرجر الحار بالكلاسيك.",
+        "",
+        "B4+B5"
+      ],
+      [
+        "Story",
+        "FAQ",
+        "إجابة أسئلة العملاء قبل الطلب.",
+        "",
+        "B0+B9"
+      ],
+      [
+        "Carousel",
+        "Anatomy of a Box",
+        "تفكيك البوكس وإظهار مكوناته بالتدريج.",
+        "",
+        "B2+B10"
+      ],
+      [
+        "Reel",
+        "Cheese Macro Teaser",
+        "لقطات قريبة للجبنة وهي بتسيح.",
+        "",
+        "B4+B5"
+      ],
+      [
+        "Static",
+        "Cheese Lovers Day",
+        "إبراز البرجر والجبنة بمناسبة يوم محبي الجبنة.",
+        "",
+        "B1+B3"
+      ],
+      [
+        "Story",
+        "Question Box",
+        "سؤال الجمهور: إيه أكتر حاجة بتدور عليها في البرجر؟",
+        "",
+        "B8"
+      ],
+      [
+        "Reel",
+        "First Bite UGC",
+        "فتح الطلب وأول قضمة ورأي حقيقي من creator.",
+        "",
+        "B7+B8"
+      ],
+      [
+        "Story",
+        "Find Your Branch",
+        "معرفة أقرب فرع وطريقة الطلب.",
+        "",
+        "B0+B9"
+      ],
+      [
+        "Carousel",
+        "Solo or Sharing",
+        "مقارنة الأكل لوحدك بالأكل مع أصحابك.",
+        "",
+        "B2+B10"
+      ],
+      [
+        "Story",
+        "Behind the Edit",
+        "كواليس التصوير والنتيجة النهائية.",
+        "",
+        "B6"
+      ],
+      [
+        "Reel",
+        "From Craving to Order",
+        "رحلة العميل من الجوع لحد استلام الطلب.",
+        "",
+        "B9+B4"
+      ],
+      [
+        "Story",
+        "Monthly Recap",
+        "التصويت على أفضل محتوى خلال الشهر.",
+        "",
+        "B0+B8"
+      ],
+      [
+        "Static",
+        "Weekend Box",
+        "تقديم البوكس كاختيار مناسب للويك إند واللمة.",
+        "",
+        "B1+B3"
+      ]
+    ]
+  },
+  "shutny": {
+    "refs": {
+      "S0": [
+        "الموقع الرسمي",
+        "https://shutny-eg.com/"
+      ],
+      "S1": [
+        "مرجع تصاميم عبايات",
+        "https://www.behance.net/gallery/240687831/Elegant-Abaya-Social-Media-Post-Design"
+      ],
+      "S2": [
+        "مرجع أزياء محتشمة editorial",
+        "https://www.behance.net/gallery/254981965/Urban-Elegance-Modest-Fashion-Editorial"
+      ],
+      "S3": [
+        "مرجع هوية أزياء",
+        "https://www.behance.net/gallery/248274091/84-Collection-Branding-Creative-Direction"
+      ],
+      "S4": [
+        "مرجع styling abaya",
+        "https://www.youtube.com/watch?v=85SwDEhJk_0"
+      ],
+      "S5": [
+        "مرجع فيديو أزياء",
+        "https://www.youtube.com/watch?v=qHPvG22hQAc"
+      ],
+      "S6": [
+        "اقتراح creator — Nourhan Hassan",
+        "https://www.instagram.com/nourhannehassanofficial/"
+      ],
+      "S7": [
+        "كتالوج المنتجات",
+        "https://shutny-eg.com/collections/all"
+      ],
+      "S8": [
+        "مرجع إعلان عبايات ونقاب",
+        "https://www.behance.net/gallery/233061419/Abayas-Niqabs-Ads-Design-Modest-Fashion-for-Women"
+      ]
+    },
+    "items": [
+      [
+        "Static",
+        "New Year Campaign",
+        "بداية السنة الجديدة مع ستايل يعبر عن شخصية العميلة.",
+        "بداية السنة الجديدة مع ستايل يعبر عن شخصيتك.",
+        "S1+S3"
+      ],
+      [
+        "Story",
+        "Color Poll",
+        "اختيار اللون المفضل من المنتجات.",
+        "",
+        "S0+S7"
+      ],
+      [
+        "Reel",
+        "One Abaya, Three Looks",
+        "عباية واحدة بثلاث إطلالات مختلفة.",
+        "",
+        "S4+S2"
+      ],
+      [
+        "Story",
+        "Outfit Choice",
+        "اختيار الإطلالة المناسبة.",
+        "",
+        "S7+S2"
+      ],
+      [
+        "Carousel",
+        "Build a Winter Look",
+        "شرح كيفية تنسيق إطلالة شتوية متكاملة.",
+        "",
+        "S3+S2"
+      ],
+      [
+        "Story",
+        "Shop the Look",
+        "عرض اللوك مع رابط المنتج.",
+        "",
+        "S0+S7"
+      ],
+      [
+        "Reel",
+        "Morning Outfit Dilemma",
+        "بنت متأخرة ومحتارة تلبس إيه.",
+        "",
+        "S4+S6"
+      ],
+      [
+        "Story",
+        "Choose Your Look",
+        "التصويت بين إطلالتين.",
+        "",
+        "S2"
+      ],
+      [
+        "Static",
+        "Winter Hero",
+        "عرض قطعة شتوية بتكوين بصري واضح.",
+        "",
+        "S1+S8"
+      ],
+      [
+        "Reel",
+        "Fabric and Details",
+        "لقطات قريبة للخامة والأكمام والتطريز.",
+        "",
+        "S2+S5"
+      ],
+      [
+        "Story",
+        "Fabric Close-Up",
+        "عرض تفاصيل الخامة.",
+        "",
+        "S7+S2"
+      ],
+      [
+        "Carousel",
+        "How to Choose Your Size",
+        "شرح قياس الجسم ومقارنة المقاسات بجدول المنتج.",
+        "",
+        "S3+S7"
+      ],
+      [
+        "Story",
+        "Layer Poll",
+        "تصويت على طريقة تنسيق الطبقات.",
+        "",
+        "S7"
+      ],
+      [
+        "Reel",
+        "From Hanger to Street",
+        "انتقال من القطعة على الشماعة لشكلها أثناء المشي.",
+        "",
+        "S2+S5"
+      ],
+      [
+        "Story",
+        "Color Pairing",
+        "اختيار الألوان المناسبة لبعضها.",
+        "",
+        "S2+S7"
+      ],
+      [
+        "Static",
+        "Quiet Confidence",
+        "إبراز الثقة بالنفس والبساطة في الملابس.",
+        "",
+        "S1+S3"
+      ],
+      [
+        "Story",
+        "Size FAQ",
+        "الإجابة عن أسئلة المقاسات.",
+        "",
+        "S7"
+      ],
+      [
+        "Carousel",
+        "Garment Details",
+        "إظهار التفاصيل والخامات والتطريز.",
+        "",
+        "S2+S3"
+      ],
+      [
+        "Reel",
+        "Product Page to Outfit",
+        "مقارنة شكل المنتج على الموقع بشكله على الطبيعة.",
+        "",
+        "S7+S2"
+      ],
+      [
+        "Story",
+        "Save Your Style",
+        "تشجيع الجمهور على حفظ اللوك.",
+        "",
+        "S6"
+      ],
+      [
+        "Reel",
+        "UGC Honest Styling",
+        "تجربة فتح المنتج وتنسيقه وتقييم المقاس.",
+        "",
+        "S6+S4"
+      ],
+      [
+        "Story",
+        "Care Label",
+        "توضيح تعليمات العناية بالقطعة.",
+        "",
+        "S7"
+      ],
+      [
+        "Carousel",
+        "Capsule Wardrobe",
+        "تنسيق عدد محدود من القطع لصناعة إطلالات متعددة.",
+        "",
+        "S3+S7"
+      ],
+      [
+        "Reel",
+        "International Day of Education",
+        "يوم في حياة طالبة وتجهيز ملابسها للجامعة.",
+        "",
+        "S4+S2"
+      ],
+      [
+        "Story",
+        "Website Navigation",
+        "شرح استخدام الموقع والوصول للمنتجات.",
+        "",
+        "S0+S7"
+      ],
+      [
+        "Reel",
+        "Order Walkthrough",
+        "شرح اختيار المنتج والمقاس واللون وإتمام الطلب.",
+        "",
+        "S0+S7"
+      ],
+      [
+        "Story",
+        "Monthly Recap",
+        "أفضل الإطلالات وأسئلة الشهر القادم.",
+        "",
+        "S6+S0"
+      ],
+      [
+        "Static",
+        "Weekend Style",
+        "إطلالة مناسبة للخروجات والويك إند.",
+        "",
+        "S1+S2"
+      ]
+    ]
+  },
+  "about-me": {
+    "refs": {
+      "A1": [
+        "عرض قصة إبراهيم — 14 شريحة",
+        "https://www.canva.com/design/DAHYkkf5xAM/view"
+      ]
+    },
+    "items": [
+      [
+        "Cinematic Personal Story",
+        "أنا مين؟",
+        "قصة شخصية من 14 شريحة بأسلوب سينمائي كوميدي عبر ثلاث مراحل: الدراسة في المعهد العالي للسينما، العمل في المودريشن كخطة بديلة، ثم اكتشاف الماركتينج والانتقال لصناعة المحتوى.",
+        "أنا مين؟",
+        "A1"
+      ]
+    ]
+  }
+}
