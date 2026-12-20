@@ -1,63 +1,72 @@
 [
-    {
-        "key":  "espressolab",
-        "images":  [
-                       "assets/publish/espressolab.webp"
-                   ]
-    },
-    {
-        "key":  "real-estate",
-        "images":  [
-                       "assets/publish/real-estate.webp"
-                   ]
-    },
-    {
-        "key":  "medical",
-        "images":  [
-                       "assets/publish/medical.webp"
-                   ]
-    },
-    {
-        "key":  "furniture",
-        "images":  [
-
-                   ]
-    },
-    {
-        "key":  "ctrl-cairo",
-        "images":  [
-
-                   ]
-    },
-    {
-        "key":  "morva",
-        "images":  [
-                       "assets/publish/morva.jpg"
-                   ]
-    },
-    {
-        "key":  "dice",
-        "images":  [
-                       "assets/publish/dice.webp"
-                   ]
-    },
-    {
-        "key":  "content-strategy",
-        "images":  [
-
-                   ]
-    },
-    {
-        "key":  "cilantro",
-        "images":  [
-                       "assets/publish/cilantro.webp"
-                   ]
-    },
-    {
-        "key":  "english-capsules",
-        "images":  [
-                       "assets/publish/english-capsules.webp"
-                   ]
-    }
+  {
+    "key": "espressolab",
+    "images": [
+      "assets/publish/espressolab.webp"
+    ]
+  },
+  {
+    "key": "real-estate",
+    "images": [
+      "assets/publish/real-estate.webp"
+    ]
+  },
+  {
+    "key": "medical",
+    "images": [
+      "assets/publish/medical.webp"
+    ]
+  },
+  {
+    "key": "furniture",
+    "images": [
+      "assets/covers/furniture.svg"
+    ]
+  },
+  {
+    "key": "ctrl-cairo",
+    "images": [
+      "assets/covers/ctrl-cairo.svg"
+    ]
+  },
+  {
+    "key": "morva",
+    "images": [
+      "assets/publish/morva.jpg"
+    ]
+  },
+  {
+    "key": "dice",
+    "images": [
+      "assets/publish/dice.webp"
+    ]
+  },
+  {
+    "key": "content-strategy",
+    "images": []
+  },
+  {
+    "key": "cilantro",
+    "images": [
+      "assets/publish/cilantro.webp"
+    ]
+  },
+  {
+    "key": "english-capsules",
+    "images": [
+      "assets/publish/english-capsules.webp"
+    ]
+  },
+  {
+    "key": "burger",
+    "images": [
+      "assets/covers/burger-in-box.svg"
+    ]
+  },
+  {
+    "key": "shutny",
+    "images": [
+      "assets/covers/shutny.svg"
+    ]
+  }
 ]
-
