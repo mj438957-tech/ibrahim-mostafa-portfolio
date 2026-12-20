@@ -1,40 +1,30 @@
-﻿# Ibrahim Mostafa — Portfolio website
+# Ibrahim Mostafa - Portfolio website
 
-A standalone, responsive portfolio built with plain HTML, CSS and JavaScript for GitHub Pages.
+Responsive portfolio built with plain HTML, CSS and JavaScript for GitHub Pages.
 
-## Run locally
+## Local preview
 
-Open `index.html` in a browser. For the project images to load consistently, run a local static server from this folder, for example:
+Run a static server from this folder:
 
 ```powershell
 py -m http.server 8000
 ```
 
-Then open `http://localhost:8000`.
+Open `http://localhost:8000`.
 
-## Publish with GitHub Pages
+## Publish on GitHub Pages
 
-1. Create a GitHub repository and upload the contents of this folder (keep `index.html` at the repository root).
-2. In the repository, open **Settings → Pages**.
-3. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
-4. Wait for the Pages URL to appear in Settings → Pages.
+The repository must be public for GitHub Pages on a free GitHub plan. After making this repository public, go to **Settings  Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
 
-The website has no build step. Keep `assets/media-index.json` and the `assets/work` folders in place. The site currently includes selected still images only. Source reference videos were left out because they are external references and should not be republished without permission. Image files are kept as visual references and labeled that way in case studies.
+## Contents
 
-## Before public launch
+- `index.html` - portfolio structure and copy
+- `style.css` - responsive design
+- `script.js` - project filters, case-study dialogs and Arabic/English switch
+- `assets/media-index.json` - project-to-image paths
+- `assets/publish/` - selected compressed stills used by the portfolio
 
-- Add the contact route you want to use in the closing section (email, LinkedIn, or another public profile).
-- Review the About copy and confirm the personal details.
-- Confirm which concept visuals can be publicly displayed and replace or remove any restricted assets.
-- Verify medical copy and current MORVA product details before using them as public claims.
-- Replace the sample document title/description if you want a different professional positioning.
+Course proposals and historical research are labeled as such. Selected media is shown as visual reference material. Medical copy and MORVA product details should be reviewed before being reused as public claims.
 
-## Structure
+Before launch, add the preferred public contact route to the closing section and review the About copy.
 
-- `index.html` — page sections and content structure
-- `style.css` — responsive visual system
-- `script.js` — project filtering, case-study dialogs and Arabic/English switch
-- `assets/work/` — selected local stills used as visual references
-- `assets/media-index.json` — paths to project visuals
-
-The case studies distinguish course proposals, research and reference material from published client work. No campaign results or client testimonials are claimed.
