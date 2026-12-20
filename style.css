@@ -157,3 +157,10 @@ html[lang='en']{--display:'Edu VIC WA NT Hand','Manrope',Arial,sans-serif;--body
 .nav-project-menu a:hover{background:rgba(124,156,43,.12)}
 .rtl .nav-projects>summary:after{margin-left:0;margin-right:5px}
 .rtl .nav-project-menu{left:auto;right:-16px}
+
+/* Preserve the selected fonts while giving display text comfortable spacing. */
+h1,h2{letter-spacing:-.025em;line-height:1.06}
+.project-info h3,.steps h3,.category-heading,.calendar-head h3{letter-spacing:-.015em}
+.project-cover strong{letter-spacing:-.025em;line-height:1.04}
+.card-one>span,.card-two>span{letter-spacing:-.025em;line-height:1.08}
+.about-stamp{letter-spacing:-.02em;line-height:1.08}
