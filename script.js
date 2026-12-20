@@ -19,8 +19,8 @@ function coverMarkup(c){
  const names={burger:'UNBOX YOUR MOOD',shutny:'STYLE YOUR WAY','ctrl-cairo':'ONE PIECE · THREE LOOKS','about-me':'14 FRAMES · ONE STORY',furniture:'ROOM TO FEEL AT HOME'};
  return '<div class="project-cover cover-'+esc(c.key)+'"><span class="cover-kicker">'+esc(c.type)+'</span><strong>'+esc(names[c.key]||c.title)+'</strong><small>'+esc(c.title)+'</small><i>IM / SELECTED WORK</i></div>';
 }
-function render(filter='all'){
- const visible=cases.filter(c=>filter==='all'||c.category===filter);
+function render(filter='campaign'){
+ const visible=cases.filter(c=>c.category===filter);
  grid.innerHTML=visible.map(c=>{const imgs=media.get(c.key)||[];const img=imgs[0];return '<article class="project-card" tabindex="0" role="button" data-key="'+esc(c.key)+'" aria-label="Open case study: '+esc(c.title)+'"><div class="project-image"><span class="project-number">'+String(cases.indexOf(c)+1).padStart(2,'0')+'</span>'+(img?'<img src="'+esc(img)+'" alt="Visual reference used in '+esc(c.title)+'" loading="lazy">':coverMarkup(c))+'</div><div class="project-info"><div><h3>'+esc(c.title)+'</h3><p>'+esc(c.summary)+'</p></div><span class="project-type">'+esc(c.type)+'</span></div></article>'}).join('');
  grid.querySelectorAll('.project-card').forEach(card=>{card.addEventListener('click',()=>openCase(card.dataset.key));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openCase(card.dataset.key)}})});
 }
@@ -47,4 +47,6 @@ function closeModal(){const modal=document.getElementById('modal');modal.classLi
 document.querySelectorAll('[data-close]').forEach(el=>el.addEventListener('click',closeModal));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');render(btn.dataset.filter)}));
 document.getElementById('lang').addEventListener('click',()=>{language=language==='en'?'ar':'en';document.documentElement.lang=language;document.body.classList.toggle('rtl',language==='ar');document.querySelectorAll('[data-en]').forEach(el=>el.innerHTML=el.dataset[language]);document.getElementById('lang').textContent=language==='en'?'عربي':'EN';});
-Promise.all([fetch('assets/media-index.json').then(r=>r.json()).catch(()=>[]),fetch('assets/case-studies.json').then(r=>r.json()).catch(()=>({}))]).then(([rows,studies])=>{rows.forEach(row=>media.set(row.key,row.images));studyData=studies;render()});
+Promise.all([fetch('assets/media-index.json').then(r=>r.json()).catch(()=>[]),fetch('assets/case-studies.json').then(r=>r.json()).catch(()=>({}))]).then(([rows,studies])=>{rows.forEach(row=>media.set(row.key,row.images));studyData=studies;render('campaign');renderStrategyPlans()});
+
+function renderStrategyPlans(){const host=document.getElementById('strategy-plans');if(!host)return;host.innerHTML=['burger','shutny'].map(key=>{const c=cases.find(x=>x.key===key),pack=studyData[key];if(!c||!pack)return '';const counts={};pack.items.forEach(x=>counts[x[0]]=(counts[x[0]]||0)+1);return '<article class="strategy-card"><span>'+esc(c.type)+'</span><h3>'+esc(c.title)+'</h3><p>'+esc(c.summary)+'</p><p><b>Campaign idea:</b> '+esc(c.idea)+'</p><div class="strategy-counts">'+Object.entries(counts).map(([k,v])=>'<span>'+esc(k)+': '+v+'</span>').join('')+'</div><button class="button primary" type="button" data-open-strategy="'+key+'">Explore all '+pack.items.length+' planned pieces ↗</button></article>'}).join('');host.querySelectorAll('[data-open-strategy]').forEach(btn=>btn.addEventListener('click',()=>openCase(btn.dataset.openStrategy)))}
