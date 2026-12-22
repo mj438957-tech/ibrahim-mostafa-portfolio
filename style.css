@@ -168,7 +168,7 @@ h1,h2{letter-spacing:-.025em;line-height:1.06}
 @media(max-width:650px){.topbar{height:auto;min-height:70px;padding:10px 5vw;display:flex;flex-wrap:wrap;row-gap:8px}.topbar nav{order:3;width:100%;margin:0!important;display:flex;gap:18px;overflow-x:auto;overflow-y:visible;white-space:nowrap;padding:7px 0 10px;scrollbar-width:thin}.topbar nav>a,.topbar nav>details{flex:0 0 auto}.topbar nav a,.topbar nav details>summary{font-size:11px}.nav-projects{position:static}.nav-project-menu{position:fixed!important;top:112px;left:5vw!important;right:auto!important;width:min(250px,90vw);min-width:0;z-index:9999;background:#f7f5ee;box-shadow:0 14px 34px rgba(17,21,20,.24)}.rtl .nav-project-menu{left:auto!important;right:5vw!important}}
 
 /* Arabic readability: keep the existing typeface and open up spacing. */
-html[lang="ar"] body{line-height:1.9;letter-spacing:.015em;word-spacing:.18em}
+html[lang="ar"] body{line-height:1.9;letter-spacing:.015em;word-spacing:.28em!important}
 html[lang="ar"] p,html[lang="ar"] li,html[lang="ar"] td,html[lang="ar"] th{line-height:1.9;letter-spacing:.015em;word-spacing:.18em}
 html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] h4{line-height:1.35;letter-spacing:0}
 html[lang="ar"] .topbar nav a,html[lang="ar"] .topbar nav summary{letter-spacing:0;line-height:1.7}
